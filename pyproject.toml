@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "langchain-askpull"
+version = "0.1.0"
+description = "LangChain tools that collect answers and citations from Doubao, DeepSeek, ChatGPT, Gemini and other AI platforms"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "AskPull", email = "support@askpull.app" }]
+keywords = ["langchain", "doubao", "deepseek", "chatgpt", "ai-search", "geo", "citations", "brand-monitoring"]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "Programming Language :: Python :: 3",
+]
+dependencies = ["askpull>=0.1.2,<0.2", "langchain-core>=1.0,<2"]
+
+[project.optional-dependencies]
+test = ["langchain-tests>=1.0,<2", "pytest>=8"]
+
+[project.urls]
+Homepage = "https://askpull.app/en"
+Documentation = "https://askpull.app/en/docs"
+Source = "https://github.com/askpull/langchain-askpull"
+
+[tool.setuptools]
+packages = ["langchain_askpull"]
+
+[tool.setuptools.package-data]
+langchain_askpull = ["py.typed"]
+
+[tool.ruff]
+line-length = 120
