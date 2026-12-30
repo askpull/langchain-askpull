@@ -158,7 +158,7 @@ class AskPullTaskAnswers(_AskPullTool):
     name: str = "askpull_get_answers"
     description: str = (
         "Read the answers of an earlier AskPull task by its task_id, for example when some were still pending. "
-        "Free. Answers are kept for 7 days. " + THIRD_PARTY
+        "Free. Answers are kept for 6 months. " + THIRD_PARTY
     )
     args_schema: type[BaseModel] = TaskInput
 

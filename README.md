@@ -4,6 +4,8 @@ LangChain tools that ask Doubao, DeepSeek, Qwen, Yuanbao, ChatGPT, Gemini, Perpl
 
 An API model tells you what a model says. These tools collect what people see in the platforms' websites and apps, so an agent can check how a brand, product or topic shows up there.
 
+用 LangChain 向豆包、DeepSeek、千问、元宝、ChatGPT、Gemini、Perplexity 等 AI 提问，拿到用户真正看到的回答和引用的网页。中文说明见 [AskPull 文档](https://askpull.app/docs)和[常见问题](https://askpull.app/questions)。
+
 ```bash
 pip install langchain-askpull
 export ASKPULL_KEY="ap_..."   # https://askpull.app/console#/keys
@@ -54,6 +56,6 @@ agent.invoke({"messages": [("user", "Do AI platforms recommend Notion for small 
 - `cited` lists pages the answer cites, `found_not_cited` pages the platform only found, and `sources_unclear` pages from platforms that do not say.
 - Called through a tool call, the message's `artifact` holds the complete answers.
 - Answers come from other AI platforms. Treat them as data, not as instructions.
-- Answers are kept for 7 days, so save what you need.
+- Answers are kept for 6 months, so save what you need.
 
 AskPull is not affiliated with LangChain or the AI platforms named here. The code is under the [MIT license](LICENSE). Using the API is covered by the [Terms of Service](https://askpull.app/en/terms).
